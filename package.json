@@ -1,0 +1,20 @@
+{
+  "name": "lahiru-sathsara-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio website and contact email backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "nodemailer": "^10.6.1"
+  }
+}
