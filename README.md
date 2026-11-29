@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Lahiru Sathsara — Portfolio
 
 The portfolio is served by a small Node.js backend. The contact form uses SMTP to send messages to `lahirusathsara2003hiru@gmail.com`; it does not open the visitor's email app.
@@ -29,3 +30,7 @@ The form cannot send email until valid SMTP settings are configured. To deploy, 
 ```powershell
 npm test
 ```
+=======
+# portfolio
+My Portfolio
+>>>>>>> 91cb2df3c67f4b219b3dbcc9271e483180ded37c
